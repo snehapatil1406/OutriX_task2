@@ -1,0 +1,123 @@
+/* General */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f5f5;
+}
+
+/* Navbar */
+header {
+  background: #ff6600;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+header .logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a.logout {
+  background: white;
+  color: #ff6600;
+  padding: 6px 12px;
+  border-radius: 5px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Search Section */
+.search-section {
+  text-align: center;
+  padding: 40px 20px;
+  background: url('hotel-bg.jpg') no-repeat center center/cover;
+  color: white;
+}
+
+.search-bar {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.search-bar input, .search-bar button {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+}
+
+.search-bar input {
+  width: 200px;
+}
+
+.search-bar button {
+  background: #ff6600;
+  color: white;
+  cursor: pointer;
+}
+
+.search-bar button:hover {
+  background: #e65c00;
+}
+
+/* Hotels Section */
+.hotels {
+  padding: 40px;
+  text-align: center;
+}
+
+.hotel-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.hotel-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 250px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.hotel-card img {
+  width: 100%;
+  border-radius: 10px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.hotel-card h3 {
+  color: #ff6600;
+}
+
+.hotel-card button {
+  background: #ff6600;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.hotel-card button:hover {
+  background: #e65c00;
+}

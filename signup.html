@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signup</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    function handleSignup(event) {
+      event.preventDefault();
+
+      // Get form values
+      const name = document.getElementById("signupName").value;
+      const email = document.getElementById("signupEmail").value;
+      const password = document.getElementById("signupPassword").value;
+      const confirmPassword = document.getElementById("signupConfirmPassword").value;
+
+      // Check if passwords match
+      if (password !== confirmPassword) {
+        alert("Passwords do not match!");
+        return;
+      }
+
+      // Save credentials in localStorage
+      localStorage.setItem("userName", name);
+      localStorage.setItem("userEmail", email);
+      localStorage.setItem("userPassword", password);
+
+      alert("Signup successful! Redirecting to dashboard...");
+
+      // Redirect to dashboard
+      window.location.href = "dashboard.html";
+    }
+  </script>
+</head>
+<body>
+  <div class="split-container">
+    <!-- Left Section -->
+    <div class="left-section">
+      <h1>Welcome to Emperio Bookings!</h1>
+      <p>Create your account and start booking your dream stays.</p>
+    </div>
+
+    <!-- Right Section -->
+    <div class="right-section">
+      <div class="login-box">
+        <img src="signup-icon.png" alt="Signup" width="80" style="margin-bottom:15px;">
+        <h2>Sign Up</h2>
+        <form onsubmit="handleSignup(event)">
+          <input type="text" id="signupName" placeholder="Full Name" required>
+          <input type="email" id="signupEmail" placeholder="Email" required>
+          <input type="password" id="signupPassword" placeholder="Password" required>
+          <input type="password" id="signupConfirmPassword" placeholder="Confirm Password" required>
+          <button type="submit">Sign Up</button>
+        </form>
+        <p>Already have an account? <a href="login.html">Login here</a></p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
